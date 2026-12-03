@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fallout | Vault 33 Resident Application</title>
+
+  <!-- Connect CSS -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Connect JavaScript -->
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <main class="terminal">
+
+    <!-- Vault-Tec Header -->
+    <header class="masthead">
+
+      <p class="brand">VAULT-TEC ⚙ INDUSTRIES</p>
+
+      <p class="serial">RESIDENT SERVICES / TERMINAL 033</p>
+
+      <h1>Vault 33 Resident Application</h1>
+
+      <p>
+        Prepare for a brighter tomorrow.
+        Register for life below the surface.
+      </p>
+
+    </header>
+
+    <!-- Bonus API Weather Section -->
+    <section class="weather" aria-labelledby="weather-heading">
+
+      <h2 id="weather-heading">Surface Transmission</h2>
+
+      <p id="weather-result" role="status">
+        Connecting to the Los Angeles weather station...
+      </p>
+
+      <p class="small">
+        Weather data:
+        <a href="https://open-meteo.com/">Open-Meteo</a>
+      </p>
+
+      <button
+        type="button"
+        id="refresh-weather"
+        class="secondary">
+        Refresh Transmission
+      </button>
+
+    </section>
+
+    <!-- Vault Resident Application -->
+    <section class="application" aria-labelledby="application-heading">
+
+      <h2 id="application-heading">Applicant Information</h2>
+
+      <p class="small">
+        All fields are required. Use fictional information for this demo.
+      </p>
+
+      <form id="vault-form" novalidate>
+
+        <!-- Field 1: Full Name -->
+        <div class="field">
+
+          <label for="full-name">Full Name</label>
+
+          <input
+            type="text"
+            id="full-name"
+            name="fullName"
+            autocomplete="name"
+            required
+            aria-describedby="full-name-error"
+            placeholder="Lucy MacLean"
+          >
+
+          <p
+            class="error"
+            id="full-name-error"
+            aria-live="polite">
+          </p>
+
+        </div>
+
+        <!-- Field 2: Email Address -->
+        <div class="field">
+
+          <label for="email">Email Address</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+            aria-describedby="email-error"
+            placeholder="lucy@example.com"
+          >
+
+          <p
+            class="error"
+            id="email-error"
+            aria-live="polite">
+          </p>
+
+        </div>
+
+        <!-- Field 3: Preferred Vault -->
+        <div class="field">
+
+          <label for="vault">Preferred Vault</label>
+
+          <select
+            id="vault"
+            name="vault"
+            required
+            aria-describedby="vault-error">
+
+            <option value="">Choose Your Vault</option>
+            <option value="31">Vault 31</option>
+            <option value="32">Vault 32</option>
+            <option value="33">Vault 33</option>
+
+          </select>
+
+          <p
+            class="error"
+            id="vault-error"
+            aria-live="polite">
+          </p>
+
+        </div>
+
+        <!-- Field 4: Preferred Occupation -->
+        <div class="field">
+
+          <label for="occupation">
+            Preferred Vault Occupation
+          </label>
+
+          <select
+            id="occupation"
+            name="occupation"
+            required
+            aria-describedby="occupation-error">
+
+            <option value="">Choose Your Occupation</option>
+            <option>Medical Officer</option>
+            <option>Vault Security</option>
+            <option>Engineer</option>
+            <option>Educator</option>
+            <option>Overseer Assistant</option>
+
+          </select>
+
+          <p
+            class="error"
+            id="occupation-error"
+            aria-live="polite">
+          </p>
+
+        </div>
+
+        <!-- Field 5: Application Reason -->
+        <div class="field wide">
+
+          <label for="reason">
+            Why Should Vault-Tec Select You?
+          </label>
+
+          <textarea
+            id="reason"
+            name="reason"
+            rows="4"
+            required
+            aria-describedby="reason-error"
+            placeholder="Tell us how you will help your fellow residents."
+          ></textarea>
+
+          <p
+            class="error"
+            id="reason-error"
+            aria-live="polite">
+          </p>
+
+        </div>
+
+        <!-- Submit Application -->
+        <button type="submit" class="wide primary">
+          Submit Application
+        </button>
+
+        <!-- Success or Failure Message -->
+        <p
+          id="form-status"
+          class="wide"
+          role="status">
+        </p>
+
+      </form>
+
+    </section>
+
+    <!-- Vault-Tec Footer -->
+    <footer>
+
+      VAULT-TEC RESIDENT SERVICES
+
+      <br>
+
+      The future begins underground!
+
+      <br>
+
+      Unofficial Fallout-inspired classroom project.
+
+      <br>
+
+      Demo only. Applications are not sent or stored.
+
+    </footer>
+
+  </main>
+
+</body>
+
+</html>
+

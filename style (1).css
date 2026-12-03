@@ -1,0 +1,249 @@
+
+/* Vault-Tec Color Palette */
+
+:root {
+  color-scheme: dark;
+  --navy: #101d2b;
+  --blue: #173a59;
+  --yellow: #ffda64;
+  --green: #a7f5b0;
+  --white: #f5f4eb;
+  --muted: #c4d2da;
+  --red: #ffb4a7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Page Background */
+
+body {
+  margin: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    #101d2b,
+    #101d2b 3px,
+    #132333 4px,
+    #132333 6px
+  );
+  color: var(--white);
+  font-family: system-ui, sans-serif;
+  line-height: 1.55;
+  padding: clamp(12px, 4vw, 42px);
+}
+
+/* Main Vault-Tec Terminal */
+
+.terminal {
+  max-width: 780px;
+  margin: auto;
+  border: 2px solid var(--yellow);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--navy);
+  box-shadow: 0 0 0 5px #253d4d,
+              0 18px 45px #0008;
+}
+
+/* Header */
+
+.masthead {
+  background: var(--blue);
+  padding: clamp(20px, 4vw, 38px);
+  border-bottom: 7px solid var(--yellow);
+}
+
+.brand,
+.serial {
+  font-family: monospace;
+  letter-spacing: 0.08em;
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+.brand {
+  color: var(--yellow);
+  font-size: 1.2rem;
+}
+
+.serial {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 5vw, 2.65rem);
+  line-height: 1.1;
+  margin: 16px 0 10px;
+  color: var(--yellow);
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin: 0 0 10px;
+  color: var(--yellow);
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+/* Pip-Boy Weather Terminal */
+
+.weather {
+  margin: 24px;
+  padding: 20px;
+  background: #0a221a;
+  border: 1px solid #4f9164;
+  border-radius: 8px;
+}
+
+.weather h2,
+#weather-result {
+  color: var(--green);
+  font-family: monospace;
+}
+
+.small {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+a {
+  color: var(--green);
+}
+
+/* Application Form */
+
+.application {
+  padding: 0 24px 24px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 18px;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+label {
+  display: block;
+  font-weight: 650;
+  margin-bottom: 6px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #8ba6b7;
+  background: #091723;
+  color: var(--white);
+  padding: 12px;
+  font: inherit;
+  border-radius: 5px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #a9bbc6;
+  opacity: 1;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Buttons */
+
+button {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 750;
+  padding: 12px 18px;
+  border: 2px solid var(--yellow);
+  border-radius: 6px;
+}
+
+.primary {
+  background: var(--yellow);
+  color: #142337;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.primary:hover {
+  background: #fff0a8;
+}
+
+.secondary {
+  background: transparent;
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.secondary:hover {
+  background: #1b422e;
+}
+
+/* Keyboard Accessibility */
+
+:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 4px;
+}
+
+/* Validation Error Messages */
+
+.error {
+  color: var(--red);
+  font-size: 0.88rem;
+  margin: 5px 0 0;
+  min-height: 1.4em;
+}
+
+[aria-invalid="true"] {
+  border: 2px solid var(--red);
+}
+
+/* Submission Messages */
+
+#form-status {
+  color: var(--green);
+  font-weight: bold;
+  margin: 0;
+}
+
+#form-status.failure {
+  color: var(--red);
+}
+
+/* Footer */
+
+footer {
+  padding: 20px 24px;
+  border-top: 1px solid #526b7a;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+/* Responsive Mobile Layout */
+
+@media (max-width: 560px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .weather {
+    margin: 16px;
+  }
+
+  .application {
+    padding: 0 16px 16px;
+  }
+}
